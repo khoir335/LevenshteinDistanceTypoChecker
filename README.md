@@ -122,14 +122,14 @@ Aplikasi web berbasis Laravel untuk mengecek dan mengevaluasi kesalahan ketik (t
   ```
   php artisan tinker
   $student = App\Models\Student::create(['name' => 'John Doe', 'email' => 'john@example.com']);
-  $assignment = App\Models\Assignment::create(['title' => 'Math Quiz', 'correct_answer' => '42']);
+  $assignment = App\Models\Assignment::create(['title' => 'Math Quiz', 'correct_answer' => 'goal']);
   exit
   ```
 - **File CSV untuk Upload Massal**: Format file CSV:
   ```
   student_id,assignment_id,student_answer
-  1,1,42
-  1,1,43
+  1,1,goal
+  1,1,goals
   ```
   - Baris pertama adalah header (akan di-skip).
   - Pastikan `student_id` dan `assignment_id` valid (ada di database).

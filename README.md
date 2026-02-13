@@ -149,7 +149,6 @@ Aplikasi web berbasis Laravel untuk mengecek dan mengevaluasi kesalahan ketik (t
 
 4. **Verifikasi Hasil**:
    - Cek tabel dashboard untuk Distance (jarak Levenshtein) dan Akurasi (%).
-   - Contoh: Jawaban "43" vs "42" → Distance: 1, Akurasi: ~95%.
 
 ## Struktur Folder
 ```

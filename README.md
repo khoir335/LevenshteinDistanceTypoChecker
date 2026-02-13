@@ -73,14 +73,14 @@ Aplikasi web berbasis Laravel untuk mengecek dan mengevaluasi kesalahan ketik (t
 ## Persyaratan Sistem
 - **PHP**: 8.1 atau lebih tinggi (direkomendasikan 8.3).
 - **Laravel**: 10.x atau lebih tinggi (kompatibel dengan versi custom seperti 12.x).
-- **Database**: MySQL (via Laragon atau server lain).
-- **Web Server**: Apache/Nginx (via Laragon).
+- **Database**: MySQL.
+- **Web Server**: Apache/Nginx.
 - **Composer**: Untuk manajemen dependensi.
 - **Browser**: Modern browser untuk akses web.
 
 ## Instalasi
 1. **Clone atau Download Proyek**:
-   - Ekstrak file ZIP proyek ke folder `C:\laragon\www\LevenshteinDistanceApp1` (atau folder Laragon Anda).
+   - Ekstrak file ZIP proyek.
 
 2. **Install Dependensi**:
    - Buka terminal (CMD atau VSCode) di folder proyek.
@@ -98,10 +98,10 @@ Aplikasi web berbasis Laravel untuk mengecek dan mengevaluasi kesalahan ketik (t
      DB_PORT=3306
      DB_DATABASE=levenshtein_db
      DB_USERNAME=root
-     DB_PASSWORD=  # Kosong jika default Laragon
+     DB_PASSWORD=  
      APP_URL=http://localhost:8001  # Sesuaikan port jika perlu
      ```
-   - Buat database `levenshtein_db` di phpMyAdmin.
+   - Buat database `levenshtein_db`.
 
 4. **Jalankan Migrasi Database**:
    - Jalankan:

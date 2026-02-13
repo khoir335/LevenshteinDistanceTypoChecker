@@ -178,7 +178,7 @@ LevenshteinDistanceApp1/
 
 ## Feedback
 
-Please report issues or suggest features via [GitHub Issues](https://github.com/khoir335/LevenshteinDistanceApp1/issues)
+Please report issues or suggest features via [GitHub Issues](https://github.com/khoir335/LevenshteinDistanceTypoChecker/issues)
 
 ## Lisensi
 Proyek ini menggunakan lisensi MIT. Silakan gunakan dan modifikasi sesuai kebutuhan.
